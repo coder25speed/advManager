@@ -57,5 +57,15 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
 
-    implementation(files("libs/advmanager-release.aar"))
+    implementation(files("libs/speed-adv.aar"))
+    implementation(files("libs/adsdk.aar"))
+    // 2. 解决 Material 主题错误的依赖 (KTS 语法)
+    implementation("com.google.android.material:material:1.10.0") // 你可以使用 1.10.0 或更新的版本
+
+    // 3. 解决当前 NoClassDefFoundError 的依赖 (KTS 语法)
+    implementation("com.google.guava:guava:31.1-android")
+
+    // 4. 你的 wrapper 依赖的其他库 (也必须添加！KTS 语法)
+    implementation("com.squareup.okhttp3:okhttp:3.12.12")
+    implementation("com.google.code.gson:gson:2.10.1")
 }

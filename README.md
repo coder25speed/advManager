@@ -17,7 +17,7 @@ AdvManager SDK 是一个客户端管理器，用于简化与 `AdService`（一�
 
 ## ⚠️ 重要前提
 
-1. **AAR 文件：** 您应已获取 `AdvManager-v1.0.aar` 文件。
+1. **AAR 文件：** 您应已获取 `advmanager-release.aar` 文件。
     
 2. **服务提供方：** 目标OTT设备**必须**安装 `AdService` 的服务提供方 App。SDK 将尝试连接到该 App 的服务。
     
